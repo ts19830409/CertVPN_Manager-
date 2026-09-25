@@ -11,7 +11,7 @@ set "BACKUP_CERT=C:\Path\To\Your\Certificate.cer"
 set "LAST_STATE=UNKNOWN"
 
 :loop
-rem РџСЂРѕРІРµСЂСЏРµРј VPN Р°РґР°РїС‚РµСЂ
+
 ipconfig /all | findstr /i "Континент АП" >nul
 
 if !errorlevel! equ 0 (
